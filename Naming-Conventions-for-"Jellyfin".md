@@ -1,4 +1,6 @@
-The general rule is: if it is proper or required to capitalize it, `Jellyfin`, capitalize it; if the opposite is true, `jellyfin`, lowercase it, but prefer capitalization. Specifically:
+The general rule is: Capitalize it, but language, file, or system conventions trump Jellyfin name conventions.
+
+Specific examples include:
 
 * Writing referring to the project in the abstract should use capitalized `Jellyfin` at all times. `the Jellyfin Project seeks to`
 * C# class and project names, including their files and directories, should use capitalized `Jellyfin` as require by the C# case standards (camelCase or PascalCase). `Jellyfin.LiveTV`
