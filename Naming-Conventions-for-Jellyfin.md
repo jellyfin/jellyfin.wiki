@@ -1,4 +1,4 @@
-The general rule is: Capitalize it, but language, file, or system conventions trump Jellyfin name conventions.
+The general rule is: Capitalize it, but language, file, or system conventions trump Jellyfin naming conventions.
 
 Specific examples include:
 
