@@ -37,5 +37,3 @@ Something not working right?
 ## Follow Us!
 
 To receive the latest project updates feel free to join [our public chat on Matrix/Riot](https://matrix.to/#/#jellyfin:matrix.org) and follow us on [Social Media](https://github.com/jellyfin/jellyfin/wiki/Social-Media).
-
-Have documentation suggestions or other technical questions? [Open an issue](https://github.com/mike-grant/haaska/issues/new)!
