@@ -7,12 +7,12 @@ Jellyfin is descended from Emby 3.5.2, ported to the .NET Core framework, and ai
 
 ---
 
-<p align="center">
-<strong>Want to get started?</strong> Choose from [Prebuilt packages](Prebuilt-Packages), or [build from source](Building-from-Source).
-</p>
-<p align="center">
-<strong>Want to contribute?</strong> Check out our [Contributing Guidelines](Contributing-to-Jellyfin).
-</p>
+
+**Want to get started?** Choose from [Prebuilt packages](Prebuilt-Packages), or [build from source](Building-from-Source).
+
+
+**Want to contribute?** Check out our [Contributing Guidelines](Contributing-to-Jellyfin).
+
 
 ---
 
