@@ -32,7 +32,7 @@ While our first priority is a stable build, we will eventually add features that
 <p align="center">
 New idea or improvement?
 <br>
-<em>Open a <a href="https://github.com/jellyfin/jellyfin/wiki/Feature-Request">Feature Request</a>.</em>
+<em>Open a <a href="https://github.com/jellyfin/jellyfin/wiki/Feature-Requests">Feature Request</a>.</em>
 </p>
 <p align="center">
 Something not working right?
