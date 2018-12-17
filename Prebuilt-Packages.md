@@ -1,7 +1,11 @@
 Prebuilt packages are available for Debian/Ubuntu and Arch, and via Docker Hub.
 
-### Debian
-Please see the [Jellyfin Debian Repository](Jellyfin-Debian-Repository) page.
+### Debian/Ubuntu
+A package repository is available at https://repo.jellyfin.org.
+For instructions on using the repo, please see the [Jellyfin Debian Repository](Jellyfin-Debian-Repository) page.
+
+**NOTE:** Ubuntu users may find that the ffmpeg dependency package is not present in their release or is simply a rebranded libav which is not directly compatible. Please obtain the ffmpeg package directly from the FFMPEG site to use Jellyfin on Ubuntu.
+
 
 ### Docker <a href="https://hub.docker.com/r/jellyfin/jellyfin"><img alt="Docker Pull Count" src="https://img.shields.io/docker/pulls/jellyfin/jellyfin.svg"></a>
 
