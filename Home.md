@@ -8,13 +8,22 @@ Jellyfin is descended from Emby 3.5.2, ported to the .NET Core framework, and ai
 ---
 
 
-**Want to get started?** Choose from [Prebuilt packages](Prebuilt-Packages), or [build from source](Building-from-Source).
-
-
-**Want to contribute?** Check out our [Contributing Guidelines](Contributing-to-Jellyfin).
-
+<p align="center">
+<strong>Want to get started?</strong> Choose from <a href="https://github.com/jellyfin/jellyfin/wiki/Prebuilt-Packages">Prebuilt Packages</a>, or <a href="https://github.com/jellyfin/jellyfin/wiki/Building-from-Source">build from source</a>.
+</p>
+<p align="center">
+<strong>Want to contribute?</strong> Check out <a href="https://github.com/jellyfin/jellyfin/wiki/Contributing-to-Jellyfin">our wiki for guidelines</a>.
+</p>
 
 ---
+
+<p align="center">
+<a href="https://github.com/jellyfin/jellyfin"><img alt="GPL 2.0 License" src="https://img.shields.io/github/license/jellyfin/jellyfin.svg"></a>
+<a href="https://cloud.drone.io/jellyfin/jellyfin"><img alt="Build Status" src="https://cloud.drone.io/api/badges/jellyfin/jellyfin/status.svg"></a>
+<a href="https://hub.docker.com/r/jellyfin/jellyfin"><img alt="Docker Pull Count" src="https://img.shields.io/docker/pulls/jellyfin/jellyfin.svg"></a>
+<a href="https://matrix.to/#/#jellyfin:matrix.org"><img alt="Chat on Matrix" src="https://img.shields.io/matrix/!JXmoIxArWgVvbKKqex/matrix.org.svg?logo=matrix"></a>
+<a href="https://www.reddit.com/r/jellyfin/"><img alt="Join our Subreddit" src="https://img.shields.io/badge/reddit-r%2Fjellyfin-%23FF5700.svg"></a>
+</p>
 
 ## Issues and Feature Requests
 
@@ -23,17 +32,14 @@ While our first priority is a stable build, we will eventually add features that
 <p align="center">
 New idea or improvement?
 <br>
-<em>Open a <a href="https://github.com/jellyfin/jellyfin/issues/new?title=[Feature Request] &amp;body=&amp;labels=feature">Feature Request</a>.</em>
+<em>Open a <a href="https://github.com/jellyfin/jellyfin/wiki/Feature-Request">Feature Request</a>.</em>
 </p>
 <p align="center">
 Something not working right?
 <br>
-<em>Open an <a href="https://github.com/jellyfin/jellyfin/issues/new?title=&amp;body=&amp;labels=bug">Issue</a>.</em>
+<em>Open an <a href="https://github.com/jellyfin/jellyfin/wiki/Issue-Guidelines">Issue</a>.</em>
 </p>
-
-
----
 
 ## Follow Us!
 
-To receive the latest project updates feel free to join [our public chat on Matrix/Riot](https://matrix.to/#/#jellyfin:matrix.org) and follow us on [Social Media](https://github.com/jellyfin/jellyfin/wiki/Social-Media).
+To receive the latest project updates feel free to join [our public chat on Matrix/Riot](https://matrix.to/#/#jellyfin:matrix.org), and follow us on [Social Media](https://github.com/jellyfin/jellyfin/wiki/Social-Media).
