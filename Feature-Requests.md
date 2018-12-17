@@ -1,5 +1,3 @@
-# Feature Requests
-
 Before you open your feature request, please know that we're currently working very hard to make the software stable. When we are able to, we'll begin working on feature requests.
 
 It is also useful to [search the existing issues](https://github.com/jellyfin/jellyfin/issues?utf8=✓&q=is%3Aissue) to make sure a similar request hasn't already been made. If one exists, consider adding a [GitHub Reaction](https://blog.github.com/2016-03-10-add-reactions-to-pull-requests-issues-and-comments/) :thumbsup: to show your support!

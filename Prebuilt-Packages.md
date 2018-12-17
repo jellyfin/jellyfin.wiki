@@ -1,4 +1,3 @@
-# Prebuilt Packages
 Prebuilt packages are available for Debian/Ubuntu and Arch, and via Docker Hub.
 
 ### Debian
