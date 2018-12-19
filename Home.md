@@ -14,6 +14,8 @@ Jellyfin is descended from Emby 3.5.2, ported to the .NET Core framework, and ai
 <p align="center">
 <strong>Want to contribute?</strong> Check out <a href="https://github.com/jellyfin/jellyfin/wiki/Contributing-to-Jellyfin">our wiki for guidelines</a>.
 </p>
+<p align="center">
+<strong>Want to check out our other WIP projects, including apps?</strong> Check out <a href="https://github.com/jellyfin">our organization homepage</a>.
 
 ---
 
