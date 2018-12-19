@@ -18,3 +18,7 @@ The Jellyfin package is in the AUR at <https://aur.archlinux.org/packages/jellyf
 ### Unraid
 
 An Unraid Docker template is available. See [this documentation page](https://github.com/jellyfin/jellyfin/blob/master/unRaid/docker-templates/README.md) for details on installing it.
+
+### Windows
+
+Windows nightly builds are available courtesy of <a href="https://github.com/LogicalPhallacy">@LogicalPhallacy</a> on the repository at <https://repo.jellyfin.org/windows>.
