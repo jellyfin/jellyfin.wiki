@@ -21,4 +21,4 @@ An Unraid Docker template is available. See [this documentation page](https://gi
 
 ### Windows
 
-Windows nightly builds courtesy of <a href="https://github.com/LogicalPhallacy">@LogicalPhallacy</a> are available at <https://repo.jellyfin.org/windows>.
+Windows builds courtesy of <a href="https://github.com/LogicalPhallacy">@LogicalPhallacy</a> are available at <https://repo.jellyfin.org/windows>.
