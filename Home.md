@@ -41,6 +41,11 @@ Something not working right?
 <br>
 <em>Open an <a href="https://github.com/jellyfin/jellyfin/wiki/Issue-Guidelines">Issue</a>.</em>
 </p>
+<p align="center">
+Errors in the logs?
+<br>
+<em>Check our <a href="https://github.com/jellyfin/jellyfin/wiki/Expected-Errors">list of common expected errors</a> to confirm if they're impacting or not.</em>
+</p>
 
 ## Follow Us!
 
