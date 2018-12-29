@@ -24,6 +24,7 @@ The Jellyfin packages in the repository are self-contained binaries, and do not 
 0. Install Jellyfin:
     ```
     sudo apt install jellyfin
+    ```
 
 #### Upgrade from Emby
 
