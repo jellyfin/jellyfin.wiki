@@ -1,0 +1,5 @@
+Jellyfin has a number of Riot room which are used for realtime discussion.
+
+* [#jellyfin:matrix.org](https://matrix.to/#/#jellyfin:matrix.org): General chat about the project.
+* <a href="https://matrix.to/#/#jellyfin:matrix.org"><img alt="jellyfin" src="https://img.shields.io/matrix/jellyfin:matrix.org.svg?logo=matrix"></a>
+*
