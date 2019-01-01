@@ -50,7 +50,7 @@ These labels help determine how critical an issue is:
 * `enhancement`: An issue that requests a modification of an existing feature.
 * `feature`: An issue that requests a new feature not present in Jellyfin.
 
-## Management Lables
+### Management Lables
 
 Finally there are a few more labels to assist in managing the project:
 
