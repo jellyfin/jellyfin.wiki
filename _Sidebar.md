@@ -5,6 +5,8 @@
   * [Debian/Ubuntu via dpkg-dev](Building-from-Source#debian-packages-via-dpkg-dev)
   * [Windows (64 bit)](Building-from-Source#windows-64-bit)
 * [Contributing to Jellyfin](Contributing-to-Jellyfin)
+  * [Contributing Code](Contributing-to-Jellyfin#contributing-code-to-jellyfin)
+  * [Other Contributions](Contributing-to-Jellyfin#other-contributions-to-jellyfin)
 * [Expected Errors](Expected-Errors)
   * [Error HttpClient: Error NameResolutionFailure](Expected-Errors#error-httpclient-error-nameresolutionfailure)
 * [Feature Requests](Feature-Requests)
