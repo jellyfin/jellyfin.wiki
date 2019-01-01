@@ -32,7 +32,7 @@ Once you're ready to open an issue, please [see this page](https://github.com/je
 
 # Issue Labels
 
-Jellyfin features a number of issue labels to assist in triaging and managing issues.
+Jellyfin features a number of issue labels to assist in triaging and managing issues. Users cannot assign these themselves due to GitHub's permissions; they will be added by an administrative team member during triaging.
 
 ### Category Labels
 
