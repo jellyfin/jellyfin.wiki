@@ -11,6 +11,8 @@
   * [Error HttpClient: Error NameResolutionFailure](Expected-Errors#error-httpclient-error-nameresolutionfailure)
 * [Feature Requests](Feature-Requests)
 * [Issue Guidelines](Issue-Guidelines)
+  * [Opening an Issue](Issue-Guidelines#opening-an-issue)
+  * [Issue Labels](Issue-Guidelines#issue-labels)
 * [Jellyfin Coding Style](Jellyfin-Coding-Style)
 * [Jellyfin Debian Repository](Jellyfin-Debian-Repository)
   * [Clean Install](Jellyfin-Debian-Repository#clean-install)
