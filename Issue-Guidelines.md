@@ -16,7 +16,7 @@ When writing an issue, please ensure you capture as much relevant detail as poss
 * Any relevant log output
 * Any non-standard configurations you use
 
-To assist in triaging, if you know which label(s) should applied to your issue, please add them to the beginning of the issue name in square brackes, like this: "[feature][UI] Add the widget to the front panel". Issues will be triaged in time by the administrative team, and these flags will be removed from the title and issue labels added. This is required due to GitHub's permission system. The list of labels can be [found above](https://github.com/jellyfin/jellyfin/wiki/Contributing-to-Jellyfin#major-issue-types).
+To assist in triaging, if you know which label(s) should applied to your issue, please add them to the beginning of the issue name in square brackes, like this: "[feature][UI] Add the widget to the front panel". Issues will be triaged in time by the administrative team, and these flags will be removed from the title and issue labels added. This is required due to GitHub's permission system. The list of labels can be [found below](https://github.com/jellyfin/jellyfin/wiki/Issue-Guidelines#issue-labels).
 
 ### Searching for issues and upvoting
 
