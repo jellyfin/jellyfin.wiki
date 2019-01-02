@@ -10,7 +10,7 @@ The Jellyfin project consists of a C# core server, a Javascript-based UI, and a 
 
 ## What should you do?                                                                                                                                                                                                                         
      
-The best way to get going is to look through the [Issues list](https://github.com/jellyfin/jellyfin/issues), find an issue you would like to work on, and start hacking. Issues are triaged regularly by the administrative team, and labels assigned that should help you find issues within your skill-set. Once you start working on an issue, please feel free to comment on it stating as much, to avoid unnecessary duplication of work.
+The best way to get going is to look through the [Issues list](https://github.com/jellyfin/jellyfin/issues), find an issue you would like to work on, and start hacking. Issues are triaged regularly by the administrative team, and labels assigned that should help you find issues within your skill-set. Once you start working on an issue, please comment on it stating your intent to work on the issue, to avoid unnecessary duplication of work.
                                                                                                    
 ### Major Issue Types
 
