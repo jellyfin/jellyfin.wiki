@@ -74,7 +74,7 @@ Even if you can't contribute code, you can still help Jellyfin! The two main thi
 
 ## Issue guidelines
 
-Please see the [Issue guidelines](IssueGuidelines) page for details.
+Please see the [Issue guidelines](Issue-Guidelines) page for details.
 
 ## Documentation
 
