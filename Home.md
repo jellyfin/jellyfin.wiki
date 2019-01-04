@@ -1,3 +1,6 @@
+This Wiki is now obsolete. Please see [our documentation page](https://jellyfin.readthedocs.io) and [repository](https://github.com/jellyfin/jellyfin-docs).
+
+---
 # Welcome to the Jellyfin wiki!
 
 
